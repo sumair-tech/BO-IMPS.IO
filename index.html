@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VENTIX | Demo</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:16px system-ui,sans-serif;background:#f1f5f9;color:#172b42}header{background:#10243b;color:white;padding:22px 6%;display:flex;justify-content:space-between;align-items:center}header strong{letter-spacing:3px}header span{font-size:13px;color:#a9c9df}main{max-width:1100px;margin:auto;padding:40px 24px}.hero{background:#163b59;color:white;border-radius:18px;padding:40px;margin-bottom:28px}h1{font-size:clamp(28px,5vw,44px);margin:12px 0}p{line-height:1.6}button{background:#087e82;color:white;border:0;border-radius:8px;padding:12px 20px;font:inherit;cursor:pointer}button:focus-visible{outline:3px solid orange}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px}.card{background:white;border:1px solid #dbe4ec;border-radius:12px;padding:22px}.number{font-size:34px;font-weight:700;color:#087e82}.muted{color:#52677c;font-size:14px}.bar{background:#e2e8f0;height:10px;border-radius:8px;overflow:hidden}.bar span{display:block;background:#087e82;height:100%}footer{text-align:center;padding:24px;color:#52677c;font-size:13px}#status{min-height:24px;color:#b5f5e7}</style>
+</head><body>
+<header><strong>VENTIX</strong><span>DEMONSTRATION PORTAL</span></header>
+<main><section class="hero"><span>PROJECT MANAGEMENT PLATFORM</span><h1>Welcome to VENTIX</h1><p>A sample enterprise dashboard published with GitHub Pages.</p><button id="test">Test website</button><p id="status" role="status">Ready to test.</p></section>
+<h2>Project overview</h2><div class="grid"><article class="card"><div class="muted">Sample projects</div><div class="number">12</div></article><article class="card"><div class="muted">Completed tasks</div><div class="number">48</div></article><article class="card"><div class="muted">Open tasks</div><div class="number">16</div></article></div>
+<h2>Sample project progress</h2><div class="grid"><article class="card"><h3>Infrastructure</h3><p>75% complete</p><div class="bar" role="progressbar" aria-label="Infrastructure" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"><span style="width:75%"></span></div></article><article class="card"><h3>Documentation</h3><p>60% complete</p><div class="bar" role="progressbar" aria-label="Documentation" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100"><span style="width:60%"></span></div></article></div></main>
+<footer>VENTIX Demo · Fictional sample data · No backend or database required</footer>
+<script>document.getElementById('test').addEventListener('click',()=>{document.getElementById('status').textContent='Success! HTML, CSS and JavaScript are working. '+new Date().toLocaleTimeString();});</script>
+</body></html>
